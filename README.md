@@ -1,7 +1,7 @@
 # Hi, I'm Giridhar Namballa 👋
 
 **Civil Engineer → Data Analyst**  
-Built hospitals, highways & industrial plants. Now I analyse data.
+Built hospitals, highways & Housing Projects. Now I analyse data.
 
 ---
 
