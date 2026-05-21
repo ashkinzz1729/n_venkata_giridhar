@@ -38,7 +38,7 @@ Built hospitals, highways & industrial plants. Now I analyse data.
 | [Healthcare Operations](https://github.com/ashkinzz1729/sql-project-1-healthcare) | Date arithmetic, CASE WHEN, Multi-JOIN |
 | [Airbnb Listings](https://github.com/ashkinzz1729/sql-project-2-airbnb) | Window functions, CTEs, RANK |
 | [Retail Supply Chain](https://github.com/ashkinzz1729/sql-project-3-retail-supply) | LAG, LEAD, Multi-JOIN |
-| [NYC Taxi Analytics](https://github.com/ashkinzz1729/sql-project-4-nyc-taxi) | PARTITION BY, time aggregations |
+| [Pitapuram Taxi Analytics](https://github.com/ashkinzz1729/sql-project-4-nyc-taxi) | PARTITION BY, time aggregations |
 | [Movie Streaming EDA](https://github.com/ashkinzz1729/sql-project-5-streaming) | Cohort analysis, ROLLUP, CUBE |
 | [Airline DB Analysis](https://github.com/ashkinzz1729/sql-project-6-airline-db) | Multi-table JOIN, delay analysis, CTE |
 
